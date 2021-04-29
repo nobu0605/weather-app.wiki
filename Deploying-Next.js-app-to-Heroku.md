@@ -10,8 +10,7 @@ I had to add the below codes to package.json.　
     "build": "next build",　  
     "start": "next start -p $PORT"　  
   }　  
-}　  
-Reference　    
+}　   
 https://github.com/mars/heroku-nextjs 　    
 　    
 We need to set up HEROKU_API_KEY and HEROKU_APP_NAME to GitHub settings.　  
