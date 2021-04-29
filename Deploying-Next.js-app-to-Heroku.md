@@ -5,6 +5,6 @@ https://github.com/mars/create-react-app-buildpack　
 　  
 We need to set up HEROKU_API_KEY and HEROKU_APP_NAME to GitHub settings.　  
 You can check your HEROKU_API_KEY from this link.　  
-https://dashboard.heroku.com/account　
+https://dashboard.heroku.com/account　  
 Reference　    
 https://www.wantedly.com/companies/tutorial/post_articles/298834　  
