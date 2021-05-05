@@ -10,5 +10,5 @@ https://developers.facebook.com/tools/debug/　
 https://cards-dev.twitter.com/validator　  
 　  
 Reference　  
-How to implement meta tag(SG/SSR/CSR） with Next.js.  
+How to implement meta tag(SG/SSR/CSR) with Next.js.  
 https://www.to-r.net/media/next-meta-tags/
