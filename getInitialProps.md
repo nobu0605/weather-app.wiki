@@ -1,1 +1,1 @@
-You can get a query with getInitialProps, if you put it on page file.
+You can get a query data with getInitialProps, if you put it on page file.
