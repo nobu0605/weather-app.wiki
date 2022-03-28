@@ -1,0 +1,1 @@
+You can get a query with getInitialProps, if you put it on page file.
